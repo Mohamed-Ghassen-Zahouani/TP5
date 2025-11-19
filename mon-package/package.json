@@ -1,0 +1,12 @@
+{
+  "name": "mon-package",
+  "version": "1.0.0",
+  "description": "Un package Node.js personnalisé",
+  "main": "index.js",
+  "author": "Ton nom",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": []
+}
